@@ -4,7 +4,7 @@ When developing with the CASPER Vitis design flow for Alveos, it is recommended 
 
 1. Download and install Ubnutu 18.04 LTS <https://releases.ubuntu.com/18.04.5/>
 2. Download and install Vitis 2020.2 <https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vitis.html>
-3. Download and install the Xilinx platform files. 
+3. Download and install both the Development Target Platform and the Deployment Target Platform. <https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/alveo/u280.html> Select the board you are targeting and the correct versions of Ubuntu and Vitis. Currently it is suggested to use versions *.201920.3-2789161_18.04.deb of the target platforms.
 3. source $XILINX_PATH/xrt/setup.sh
 4. source $XILINX_PATH/Vitis/2020.1/settings64.sh
 5. Start vitis using: $*vitis*
