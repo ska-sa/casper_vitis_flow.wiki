@@ -30,15 +30,15 @@ If vitis cant find **libxilinxopencl.so.2** when building make sure you have sou
 ## Misc notes
 
 At times I have had to export the following to get things working:
-export PLATFORM_REPO_PATHS="/home/wnew/Downloads/Xilinx Vitis 2019.2 Exercises Support Platforms/platforms/"
-export PLATFORM_REPO_PATHS="/opt/xilinx/platforms/xilinx_u200_xdma_201830_2/"
-export PLATFORM_REPO_PATHS=/home/wnew/Downloads/xilinx_vitis_2019.2_exercises_support_platforms/
-export XILINX_VITIS=/opt/xilinx/Vitis/2020.1
-export XILINX_XRT=/opt/xilinx/xrt
-export XILINX_VIVADO=/opt/xilinx/Vivado/2020.1
-export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib
-export XILINX_XRT=/opt/xilinx/xrt
-export XCL_EMULATION_MODE=hw_emu
-export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/
-export PYTHONPATH=/opt/xilinx/xrt/python
-export PATH=/opt/xilinx/xrt/bin
+export PLATFORM_REPO_PATHS="/home/wnew/Downloads/Xilinx Vitis 2019.2 Exercises Support Platforms/platforms/"  
+export PLATFORM_REPO_PATHS="/opt/xilinx/platforms/xilinx_u200_xdma_201830_2/"  
+export PLATFORM_REPO_PATHS=/home/wnew/Downloads/xilinx_vitis_2019.2_exercises_support_platforms/  
+export XILINX_VITIS=/opt/xilinx/Vitis/2020.1  
+export XILINX_XRT=/opt/xilinx/xrt  
+export XILINX_VIVADO=/opt/xilinx/Vivado/2020.1  
+export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib  
+export XILINX_XRT=/opt/xilinx/xrt  
+export XCL_EMULATION_MODE=hw_emu  
+export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/  
+export PYTHONPATH=/opt/xilinx/xrt/python  
+export PATH=/opt/xilinx/xrt/bin  
