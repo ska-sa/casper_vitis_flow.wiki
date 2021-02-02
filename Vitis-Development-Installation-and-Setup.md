@@ -22,7 +22,7 @@ $*export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu*
 
 If vitis cant find **libxilinxopencl.so.2** when building make sure you have sourced xrt’s setup.sh
 
-***source /opt/xilinx/xrt/setup.sh***
+$*source /opt/xilinx/xrt/setup.sh*
 
 
 
