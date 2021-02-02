@@ -13,15 +13,12 @@ When developing with the CASPER Vitis design flow for Alveos, it is recommended 
 
 The above will get you to a point where you are able to open Vitis, create and edit projects. But to build designs you will need to install a few other packages. These packages are dependent on whether you plan to build from the commandline with Makefiles or from the Vitis Eclipse IDE.
 
-## IDE
+## Issues
 
-
-## Commandline
+### Commandline
 When building for hardware emulation: caught Tcl error:  ./elaborate.sh: line 20: LIBRARY_PATH: unbound variable
 
 $*export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu*
-
-## Issues
 
 ### Vitis IDE issues:
 
