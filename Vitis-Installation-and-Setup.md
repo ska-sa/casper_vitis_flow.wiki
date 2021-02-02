@@ -11,8 +11,12 @@ When developing with the CASPER Vitis design flow for Alveos, it is recommended 
 
 
 
-The above will get you to a point where you are able to open vitis, create and edit projects. But to build designs you will need to install a few other packages. From here you can do everything through either the command line and makefiles or through the IDE.
+The above will get you to a point where you are able to open vitis, create and edit projects. But to build designs you will need to install a few other packages. These packages are dependent on whether you plan to build from the commandline with Makefiles or from the Vitis Eclipse IDE.
 
+##IDE
+
+
+##Commandline
 
 ## Issues
 
