@@ -1,14 +1,17 @@
 # Vitis Installation and Setup
 
-When developing with the CASPER Vitis design flow it is recommended to use the **Ubuntu 18.04**  OS with **Vitis 2020.2**
+When developing with the CASPER Vitis design flow for Alveos, it is recommended to use the **Ubuntu 18.04**  OS with **Vitis 2020.2**
 
 1. Download and install Ubnutu 18.04 LTS <https://releases.ubuntu.com/18.04.5/>
 2. Download and install Vitis 2020.2 <https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vitis.html>
+3. Download and install the Xilinx platform files. 
 3. source $XILINX_PATH/xrt/setup.sh
 4. source $XILINX_PATH/Vitis/2020.1/settings64.sh
 5. Start vitis using: $*vitis*
 
 
+
+The above will get you to a point where you are able to open vitis, create and edit projects. But to build designs you will need to install a few other packages. From here you can do everything through either the command line and makefiles or through the IDE.
 
 
 ## Issues
