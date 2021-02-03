@@ -38,6 +38,5 @@ At times I have had to export one or more of the following to get things working
 <code>export XILINX_XRT=/opt/xilinx/xrt</code>  
 <code>export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib</code>  
 <code>export XCL_EMULATION_MODE=hw_emu</code>  
-<code>export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/</code>  
 <code>export PYTHONPATH=/opt/xilinx/xrt/python</code>  
 <code>export PATH=/opt/xilinx/xrt/bin</code>  
