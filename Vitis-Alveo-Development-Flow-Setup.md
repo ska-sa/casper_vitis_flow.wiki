@@ -1,5 +1,3 @@
-# Vitis/Alveo Development Flow Setup
-
 When developing with the CASPER Vitis design flow for Alveos, it is recommended to use the **Ubuntu 18.04**  OS with **Vitis 2020.2**
 
 1. Download and install **Ubnutu 18.04** LTS <https://releases.ubuntu.com/18.04.5/>
