@@ -6,23 +6,24 @@ When developing with the CASPER Vitis design flow for Alveos, it is recommended 
 2. Download and install **Vitis 2020.2** <https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vitis.html>
 3. Download and install the **Xilinx Runtime**, ensuring to select the correect hardware platform and versions of Ubuntu and Vitis.<https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/alveo/u280.html>
 3. From the same page download and install both the **Development Target Platform** and the **Deployment Target Platform**. Currently it is suggested to use versions *.201920.3-2789161_18.04.deb.
-4. Now you will need to install the **opencl drives**, this can be done with the following command: ***sudo apt install opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev***
-5. *source $XILINX_PATH/xrt/setup.sh*
-6. *source $XILINX_PATH/Vitis/2020.1/settings64.sh*
+4. Now you will need to install the **opencl drives**, this can be done with the following command:  
+<code>sudo apt install opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev</code>
+5. <code>source $XILINX_PATH/xrt/setup.sh</code>
+6. <code>source $XILINX_PATH/Vitis/2020.1/settings64.sh</code>
 7. Start vitis using: $*vitis*
 
 The above will get you to a point where you are able to open Vitis, create and edit projects. But you may encounter some of the errors listed below.
 
 ## Issues
 
-When building for hardware emulation: caught Tcl error:  ./elaborate.sh: line 20: LIBRARY_PATH: unbound variable
+1. When building for hardware emulation: caught Tcl error:  ./elaborate.sh: line 20: LIBRARY_PATH: unbound variable
 
-$*export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu*
+<code>export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu</code>
 
 
-If vitis cant find **libxilinxopencl.so.2** when building make sure you have sourced xrt’s setup.sh
+2. If vitis cant find **libxilinxopencl.so.2** when building make sure you have sourced xrt’s setup.sh
 
-$*source /opt/xilinx/xrt/setup.sh*
+<code>source /opt/xilinx/xrt/setup.sh</code>
   
   
   
@@ -31,12 +32,12 @@ $*source /opt/xilinx/xrt/setup.sh*
 ## Misc notes
 
 At times I have had to export one or more of the following to get things working:  
-export PLATFORM_REPO_PATHS="/opt/xilinx/platforms/xilinx_u280_xdma_201830_2/"  
-export XILINX_VIVADO=/opt/xilinx/Vivado/2020.2  
-export XILINX_VITIS=/opt/xilinx/Vitis/2020.2  
-export XILINX_XRT=/opt/xilinx/xrt  
-export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib  
-export XCL_EMULATION_MODE=hw_emu  
-export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/  
-export PYTHONPATH=/opt/xilinx/xrt/python  
-export PATH=/opt/xilinx/xrt/bin  
+<code>export PLATFORM_REPO_PATHS="/opt/xilinx/platforms/xilinx_u280_xdma_201830_2/"</code>  
+<code>export XILINX_VIVADO=/opt/xilinx/Vivado/2020.2</code>
+<code>export XILINX_VITIS=/opt/xilinx/Vitis/2020.2</code>  
+<code>export XILINX_XRT=/opt/xilinx/xrt</code>  
+<code>export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib</code>  
+<code>export XCL_EMULATION_MODE=hw_emu</code>  
+<code>export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/</code>  
+<code>export PYTHONPATH=/opt/xilinx/xrt/python</code>  
+<code>export PATH=/opt/xilinx/xrt/bin</code>  
