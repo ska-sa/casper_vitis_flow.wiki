@@ -7,4 +7,6 @@ Another great source of info is Xilinx's official **Vitis documentation** page: 
 
 Here is another set of tutorials and examples from Xilinx *https://github.com/Xilinx/Vitis-Tutorials*
 
-Another great source of articles is **The Microzed Chronicles**. http://www.microzedchronicles.com/ They deal with everything Xilinx and have some good material on Vitis environment
+Xilinx hosts some documentation on confluence here: https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/297009243/Vitis+Unified+Software+Platform
+
+Another great source of articles is **The Microzed Chronicles**. http://www.microzedchronicles.com/ They deal with everything Xilinx and have some good material on Vitis environment. 
